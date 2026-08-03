@@ -1,0 +1,8 @@
+prefix=/home/wang/seg_ws/devel_isolated/deeplabv3_segmentation
+
+Name: deeplabv3_segmentation
+Description: Description of deeplabv3_segmentation
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

@@ -1,0 +1,6 @@
+<launch>
+    <include file="$(find navigation)/launch/map_loader.launch"/>
+
+    <include file="$(find navigation)/launch/movebase_node.launch"/>
+
+</launch>

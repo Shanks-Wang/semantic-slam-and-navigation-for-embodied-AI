@@ -1,0 +1,2 @@
+- setup-file:
+    local-name: /home/wang/seg_ws/devel_isolated/deeplabv3_segmentation/setup.sh

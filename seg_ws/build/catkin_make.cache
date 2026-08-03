@@ -1,0 +1,2 @@
+deeplabv3_segmentation:navigation:octomap_node
+-DCMAKE_BUILD_TYPE=RelWithDebInfo -DCATKIN_DEVEL_PREFIX=/home/wang/seg_ws/devel -DCMAKE_INSTALL_PREFIX=/home/wang/seg_ws/install -G Unix Makefiles

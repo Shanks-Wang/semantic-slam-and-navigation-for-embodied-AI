@@ -1,0 +1,8 @@
+<launch>
+    <!-- 在 gazebo 中显示机器人模型 -->
+    <node pkg="deeplabv3_segmentation" type="deeplabv3_segementation_adk.py" name="segformer_segmentation_node"  />
+
+    <node pkg="deeplabv3_segmentation" type="cloudpoint.py" name="global_semantic_pointcloud_node"   />
+    
+   
+</launch>
