@@ -1,0 +1,2 @@
+robot_sim
+-DCMAKE_BUILD_TYPE=RelWithDebInfo -DCATKIN_DEVEL_PREFIX=/home/wang/robot_sim/devel -DCMAKE_INSTALL_PREFIX=/home/wang/robot_sim/install -G Unix Makefiles
