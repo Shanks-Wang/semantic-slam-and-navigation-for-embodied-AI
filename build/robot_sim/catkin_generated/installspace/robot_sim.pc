@@ -1,8 +1,0 @@
-prefix=/home/wang/robot_sim/install
-
-Name: robot_sim
-Description: Description of robot_sim
-Version: 0.0.0
-Cflags: 
-Libs: -L${prefix}/lib 
-Requires: 
